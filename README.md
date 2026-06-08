@@ -2,7 +2,7 @@
 
 A simple Python greeter.
 
-## Uasge
+## Usage
 
 ```bash
 python hello.py
